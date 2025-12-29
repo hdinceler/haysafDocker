@@ -1,0 +1,12 @@
+# Environment
+.env
+
+# Docker volumes
+db_data/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
